@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+ENV/
+env/
+
+build/
+dist/
+*.egg-info/
+
+.DS_Store
+Thumbs.db
+
+# Qt/PySide
+*.qmlc
+*.jsc
+
+# Local data / large files
+data/
+test_files/
+*.mzML
+*.mzXML
+*.mgf
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
